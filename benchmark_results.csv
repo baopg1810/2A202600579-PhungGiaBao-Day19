@@ -1,0 +1,141 @@
+﻿stt,cau_hoi,graphrag_answer,flatrag_answer,graphrag_time,flatrag_time,graphrag_edges,flatrag_docs,diem_graphrag,diem_flatrag,winner,ly_do
+1,Những công ty nào cạnh tranh với Tesla đã ghi nhận tăng trưởng doanh số EV trên 50% trong Q1 2024?,"Dựa trên thông tin được cung cấp, không có đủ dữ liệu để xác định các công ty cạnh tranh với Tesla đã ghi nhận tăng trưởng doanh số EV trên 50% trong Q1 2024. Context chỉ cung cấp thông tin về Zeekr Intelligent Technology Holding Limited, bao gồm doanh số, số lượng xe giao, doanh thu, lợi nhuận gộp và biên lợi nhuận trong Q1 2024 và các quý trước đó. Tuy nhiên, không có thông tin về doanh số của Tesla hoặc các đối thủ cạnh tranh khác để so sánh mức tăng trưởng.","Dựa trên các đoạn văn bản được cung cấp, không có thông tin nào cho biết những công ty nào cạnh tranh với Tesla đã ghi nhận tăng trưởng doanh số EV trên 50% trong Q1 2024.
+
+Các văn bản chỉ đề cập đến việc tăng trưởng doanh số EV nói chung đang chậm lại ở Mỹ (doc_2) và sự cạnh tranh ngày càng tăng trong thị trường EV (doc_61, doc_40). Tuy nhiên, không có dữ liệu cụ thể về tăng trưởng doanh số của các đối thủ cạnh tranh của Tesla trong Q1 2024.",1.49,1.88,16,5,4,2,GraphRAG,Multi-hop: Tesla → competitors → growth data
+2,Mối quan hệ giữa quy định ZEV (Zero-Emission Vehicle) và tỷ lệ thị phần EV ở các bang là gì?,"Dựa trên thông tin được cung cấp, các bang có quy định về Xe phát thải bằng không (ZEV) có tỷ lệ xe điện (EV) chiếm **5%**. Các bang này cũng có sẵn **ít nhất 13 mẫu xe điện bổ sung**.
+
+Các bang có quy định ZEV chịu trách nhiệm cho **khoảng hai phần ba doanh số bán xe điện tại Mỹ năm 2020**, mặc dù chỉ chiếm **ít hơn một phần ba tổng doanh số bán xe hạng nhẹ**. Điều này cho thấy quy định ZEV có tác động đáng kể đến việc thúc đẩy thị phần EV tại các bang áp dụng chúng.","Dựa trên các đoạn văn bản được cung cấp, không có thông tin trực tiếp nào giải thích mối quan hệ giữa quy định ZEV (Zero-Emission Vehicle) và tỷ lệ thị phần EV ở các bang.
+
+Tuy nhiên, [doc_1] có đề cập rằng ""các bang và thành phố có thị trường xe điện thành công nhất tiếp tục có sự hỗ trợ mạnh mẽ nhất"" cho việc thúc đẩy xe điện. Điều này ngụ ý rằng các quy định hoặc chính sách hỗ trợ (có thể bao gồm quy định ZEV) có thể đóng vai trò quan trọng trong việc thúc đẩy thị phần EV tại các bang.",1.88,2.48,19,5,5,2,GraphRAG,Policy chain: ZEV regulation → State → Market share
+3,Thương hiệu xe sang nào có tăng trưởng EV mạnh nhất và mẫu xe nào là động lực chính?,"Dựa trên thông tin được cung cấp, không có dữ liệu để xác định thương hiệu xe sang nào có tăng trưởng EV mạnh nhất hoặc mẫu xe nào là động lực chính.
+
+Context chỉ đề cập đến Vinfast là một nhà sản xuất xe điện với sứ mệnh làm cho xe điện dễ tiếp cận với mọi người. Vinfast đã báo cáo kết quả tài chính cho quý 3 năm 2024, giao 21.912 xe và đạt doanh thu 511,6 triệu USD. Vinfast cũng đã trở thành thương hiệu ô tô bán chạy nhất tại Việt Nam. Tuy nhiên, không có thông tin nào về phân khúc xe sang hay các mẫu xe cụ thể đóng góp vào sự tăng trưởng.","Dựa trên các đoạn văn bản được cung cấp, không có thông tin nào đề cập đến thương hiệu xe sang nào có tăng trưởng EV mạnh nhất hoặc mẫu xe nào là động lực chính.
+
+Các văn bản chỉ đề cập đến xu hướng chung của thị trường xe điện tại Mỹ, bao gồm:
+*   Tăng trưởng doanh số xe điện tại Mỹ đang chậm lại trong quý 1 năm 2024.
+*   Doanh số xe điện tại Mỹ đã vượt mốc 1 triệu vào năm 2023.
+*   Xe điện là phân khúc phát triển nhanh nhất trong thị trường ô tô Mỹ năm 2023.
+*   Xu hướng tăng trưởng xe điện toàn cầu đang chậm lại và xe hybrid (HEV) cùng plug-in hybrid (PHEV) đang cạnh tranh hơn.
+
+Do đó, không thể xác định thương hiệu xe sang nào có tăng trưởng EV mạnh nhất và mẫu xe nào là động lực chính từ các thông tin này.",2.33,3.38,20,5,4,3,GraphRAG,Entity link: Brand → Model → Sales figure
+4,Cơ sở hạ tầng sạc điện (charging infrastructure) ảnh hưởng thế nào đến tỷ lệ áp dụng EV tại các thành phố Mỹ?,"Dựa trên thông tin được cung cấp, **không có dữ liệu nào đề cập trực tiếp đến ảnh hưởng của cơ sở hạ tầng sạc điện đến tỷ lệ áp dụng EV tại các thành phố Mỹ.**
+
+Context chỉ tập trung vào các quy định về xe không phát thải (ZEV regulations) tại các bang, tỷ lệ xe điện, số lượng mẫu xe điện có sẵn, và doanh số bán hàng của xe điện tại Mỹ. Ngoài ra, thông tin về VinFast, một nhà sản xuất xe điện, cũng được cung cấp nhưng không liên quan đến cơ sở hạ tầng sạc.","Dựa trên các đoạn văn bản được cung cấp, không có thông tin trực tiếp nào giải thích **cơ sở hạ tầng sạc điện ảnh hưởng như thế nào đến tỷ lệ áp dụng EV tại các thành phố Mỹ**.
+
+Các đoạn văn bản đề cập đến sự tăng trưởng của thị trường xe điện tại Mỹ (doc_1, doc_35), sự gia tăng doanh số xe điện toàn cầu (doc_70), và dự báo tăng trưởng doanh số xe điện toàn cầu (doc_32). Tuy nhiên, chúng không đi sâu vào mối liên hệ cụ thể giữa cơ sở hạ tầng sạc và tỷ lệ chấp nhận EV ở cấp độ thành phố.
+
+Do đó, không đủ thông tin để trả lời câu hỏi này.",1.24,2.48,20,5,5,2,GraphRAG,Causal chain: Charger density → City → Adoption rate
+5,Đạo luật IRA (Inflation Reduction Act) tác động thế nào đến doanh số EV và xu hướng thuê xe (leasing)?,"Dựa trên thông tin được cung cấp, không có dữ liệu nào đề cập trực tiếp đến Đạo luật IRA (Inflation Reduction Act) và tác động của nó đến doanh số EV cũng như xu hướng thuê xe.
+
+Context chỉ cung cấp thông tin về:
+*   Vinfast là nhà sản xuất xe điện với sứ mệnh làm cho xe điện dễ tiếp cận hơn.
+*   Kết quả tài chính của Vinfast trong Q3 2024.
+*   Tình hình thị trường xe điện tại các bang có quy định về xe không phát thải (ZEV), bao gồm tỷ lệ xe điện và số lượng mẫu xe điện có sẵn.
+*   Vinfast đã trở thành thương hiệu ô tô bán chạy nhất tại Việt Nam.
+
+Do đó, không thể trả lời câu hỏi về tác động của Đạo luật IRA dựa trên context này.","Dựa trên các đoạn văn bản được cung cấp, Đạo luật IRA (Inflation Reduction Act) đã có tác động tích cực đến thị trường xe điện (EV) tại Hoa Kỳ.
+
+Cụ thể, IRA đã **tăng tốc thị trường xe điện và sản xuất pin tại Mỹ**, dẫn đến **tăng trưởng mạnh mẽ về đầu tư** vào lĩnh vực này. Trong vòng 18 tháng sau khi đạo luật được thông qua, các nhà sản xuất đã công bố **188 tỷ USD đầu tư** vào sản xuất xe điện và pin EV tại Mỹ, tạo ra 195.000 việc làm liên quan đến EV.
+
+Tuy nhiên, các đoạn văn bản **không cung cấp thông tin cụ thể về tác động của IRA đến xu hướng thuê xe (leasing)**.",1.83,2.1,20,5,4,3,GraphRAG,Policy → Sales → Leasing behavior chain
+6,Các bang có quy định ZEV đóng góp bao nhiêu phần trăm tổng doanh số EV toàn quốc Mỹ năm 2020?,"Dựa trên thông tin được cung cấp, các bang có quy định ZEV (Zero-Emission Vehicle) chịu trách nhiệm cho **khoảng hai phần ba (about two-thirds)** tổng doanh số xe điện của Mỹ vào năm 2020.","Dựa trên các đoạn văn bản được cung cấp, không có thông tin nào cho biết các bang có quy định ZEV đóng góp bao nhiêu phần trăm tổng doanh số EV toàn quốc Mỹ năm 2020.
+
+Các đoạn văn bản chỉ đề cập đến tổng doanh số EV tại Mỹ năm 2020 là khoảng 315.000 xe, chiếm 2,4% thị phần xe mới bán ra. Tuy nhiên, không có dữ liệu phân tách theo các bang có quy định ZEV.",1.1,2.0,11,5,5,3,GraphRAG,Aggregate: ZEV states → Total EV sales share
+7,Yếu tố nào phân biệt 10 thành phố có tỷ lệ áp dụng EV cao nhất so với những thành phố thấp nhất?,"Dựa trên thông tin được cung cấp, không có đủ dữ liệu để xác định yếu tố phân biệt 10 thành phố có tỷ lệ áp dụng EV cao nhất so với những thành phố thấp nhất. Context chỉ đề cập đến sự tăng trưởng chung của thị trường xe điện và các quy định về xe không phát thải (ZEV) ở một số bang, nhưng không đi sâu vào phân tích cấp độ thành phố.","Dựa trên các đoạn văn bản được cung cấp, không có thông tin nào mô tả các yếu tố phân biệt 10 thành phố có tỷ lệ áp dụng EV cao nhất so với những thành phố thấp nhất.
+
+Các đoạn văn bản chỉ đề cập đến sự tăng trưởng chung của thị trường xe điện tại Hoa Kỳ và trên toàn cầu, cũng như các yếu tố ảnh hưởng đến tâm lý người tiêu dùng và tốc độ chấp nhận EV. Tuy nhiên, không có chi tiết cụ thể nào về các yếu tố địa lý, chính sách địa phương hay đặc điểm dân số của các thành phố có tỷ lệ áp dụng EV cao.",1.49,2.21,8,5,4,3,GraphRAG,Multi-factor city comparison via graph
+8,Xu hướng xe hybrid sạc điện (PHEV) ở Trung Quốc khác với xu hướng BEV thuần túy như thế nào?,"Dựa trên thông tin được cung cấp, không có đủ dữ liệu để so sánh xu hướng xe hybrid sạc điện (PHEV) với xe điện thuần túy (BEV) tại Trung Quốc.
+
+Context chỉ đề cập đến việc xe hybrid sạc điện (PHEV) có thể ""không phát thải khí thải ống xả"" (No Tailpipe Emissions). Tuy nhiên, không có thông tin nào về thị trường Trung Quốc, xu hướng của PHEV hay BEV tại đây, hoặc bất kỳ sự khác biệt nào giữa hai loại xe này.","Dựa trên các đoạn văn bản được cung cấp, không có thông tin nào đề cập cụ thể đến xu hướng xe hybrid sạc điện (PHEV) ở Trung Quốc so với xe thuần điện (BEV).
+
+Các đoạn văn bản chỉ ra rằng:
+*   Doanh số xe điện (EV) toàn cầu đang chậm lại, và xe hybrid (HEV) cùng xe hybrid sạc điện (PHEV) đang cạnh tranh hơn dự kiến ([doc_40]).
+*   Trung Quốc đang dẫn đầu toàn cầu về ngành công nghiệp xe điện (EV) và pin xe điện, sản xuất phần lớn xe EV và pin EV của thế giới, đồng thời có nhiều đổi mới đáng chú ý ([doc_66], [doc_43]).
+*   Doanh số xe điện chở khách toàn cầu đã vượt mười triệu chiếc vào năm 2022 và dự kiến sẽ đạt khoảng 40 triệu vào năm 2030 ([doc_70]).
+
+Tuy nhiên, không có dữ liệu hoặc phân tích nào so sánh trực tiếp xu hướng của PHEV với BEV tại thị trường Trung Quốc.",1.71,3.03,15,5,4,3,GraphRAG,China PHEV vs BEV comparative reasoning
+9,Hành động của các công ty tiện ích điện (utility companies) liên quan như thế nào đến tỷ lệ áp dụng EV đô thị?,"Dựa trên thông tin được cung cấp, các khu vực đô thị có tỷ lệ áp dụng xe điện (EV) cao nhất vào năm 2020 **có sự kết hợp mạnh mẽ của các hành động khuyến khích từ tiểu bang, thành phố và các công ty tiện ích điện**.
+
+Điều này cho thấy hành động của các công ty tiện ích điện, cùng với các biện pháp từ chính quyền tiểu bang và thành phố, đóng vai trò quan trọng trong việc thúc đẩy tỷ lệ áp dụng EV tại các khu vực đô thị.","Dựa trên các đoạn văn bản được cung cấp, không có thông tin chi tiết nào giải thích hành động cụ thể của các công ty tiện ích điện (utility companies) liên quan đến tỷ lệ áp dụng EV đô thị.
+
+Tuy nhiên, [doc_1] có đề cập rằng ""các tiểu bang và thành phố có thị trường xe điện thành công nhất tiếp tục có những hành động mạnh mẽ nhất từ các công ty tiện ích điện"". Điều này ngụ ý rằng có mối liên hệ giữa hành động của các công ty tiện ích điện và sự thành công của thị trường xe điện ở cấp độ đô thị, nhưng không nêu rõ bản chất của những hành động đó.",1.32,2.13,8,5,4,2,GraphRAG,Utility company → City adoption traversal
+10,Mối quan hệ giữa việc cắt giảm giá EV và sự thay đổi thị phần trong Q1 2024 là gì?,"Dựa trên thông tin được cung cấp, không có dữ liệu trực tiếp nào cho thấy mối quan hệ giữa việc cắt giảm giá EV và sự thay đổi thị phần trong Q1 2024. Context chỉ cung cấp các số liệu về doanh số, lợi nhuận, biên lợi nhuận và số lượng xe giao của Zeekr Intelligent Technology Holding Limited trong các quý và tháng cụ thể.
+
+Để trả lời câu hỏi này, cần có thêm thông tin về:
+*   Các hoạt động cắt giảm giá của các hãng xe EV khác trên thị trường.
+*   Dữ liệu về thị phần của các hãng xe EV trong Q1 2024.
+*   Phân tích tác động của việc điều chỉnh giá đến thị phần.","Dựa trên các đoạn văn bản được cung cấp, không có thông tin nào đề cập đến mối quan hệ giữa việc cắt giảm giá EV và sự thay đổi thị phần trong Q1 2024.
+
+Các đoạn văn bản chỉ ra rằng:
+*   Tăng trưởng doanh số xe điện (EV) tại Mỹ đang chậm lại trong Q1 2024, với thị phần giảm so với Q4 2023 ([doc_2]).
+*   Doanh số EV toàn cầu đang chậm lại, và xe hybrid (HEV) cùng plug-in hybrid (PHEV) cạnh tranh hơn dự kiến ([doc_40]).
+*   Năm 2023, doanh số EV tại Mỹ vượt mốc 1 triệu xe, chiếm 7.6% thị phần tổng thể ([doc_30]).
+*   Có đề cập đến việc Tổng thống Trump có ý định đảo ngược các chính sách thân thiện với môi trường, bao gồm cả việc thu hồi lệnh bắt buộc xe điện, điều này đã ảnh hưởng tiêu cực đến tâm lý thị trường ([doc_31]).
+
+Tuy nhiên, không có thông tin nào liên kết trực tiếp các yếu tố này với việc cắt giảm giá EV.",1.69,2.87,15,5,4,3,GraphRAG,Price cut → Market dynamics chain
+11,Thị phần của Tesla trên thị trường EV Mỹ trong Q1 2024 là bao nhiêu phần trăm?,"Dựa trên thông tin được cung cấp, không có dữ liệu về thị phần của Tesla trên thị trường EV Mỹ trong Q1 2024. Context chỉ tập trung vào kết quả kinh doanh của Zeekr Intelligent Technology Holding Limited.","Dựa trên các đoạn văn bản được cung cấp, không có thông tin cụ thể về thị phần của Tesla trên thị trường EV Mỹ trong Q1 2024.
+
+Các đoạn văn bản chỉ đề cập đến:
+*   Tổng doanh số xe điện tại Mỹ trong Q1 2024 là 268.909 chiếc, chiếm 7,3% tổng doanh số xe mới.
+*   Sự tăng trưởng doanh số xe điện đang chậm lại.
+*   Tesla là một trong những nhà sản xuất xe điện lớn trên thị trường.
+
+Tuy nhiên, không có dữ liệu nào cho biết tỷ lệ phần trăm thị phần cụ thể của Tesla trong giai đoạn này.",1.1,2.33,15,5,4,4,Ngang nhau,Tra cứu một giá trị đơn
+12,Doanh số EV toàn cầu được dự báo tăng trưởng bao nhiêu phần trăm vào năm 2024 theo Citi Research?,"Dựa trên thông tin được cung cấp từ đồ thị tri thức, không có dữ liệu nào đề cập đến dự báo tăng trưởng doanh số EV toàn cầu vào năm 2024 theo Citi Research. Context chỉ tập trung vào thị phần xe điện, số lượng mẫu xe điện có sẵn và vai trò của các bang có quy định ZEV đối với doanh số xe điện tại Hoa Kỳ vào năm 2020.","Theo báo cáo của Citi Research, doanh số xe điện chạy pin (BEV) toàn cầu được dự báo tăng trưởng **12%** trong năm 2024. Tuy nhiên, mức tăng trưởng này được mô tả là ""khiêm tốn"" và có sự khác biệt theo từng khu vực, với châu Âu dự kiến giảm -1% trong khi Trung Quốc tăng 6%. Citi Research cho rằng tâm lý thị trường hiện tại đối với xe điện đang quá tiêu cực và dự kiến sẽ cải thiện trong tương lai.",1.37,2.1,10,5,4,4,Ngang nhau,Tra cứu số liệu đơn
+13,Mức ưu đãi thuế tối đa từ IRA cho người mua xe điện là bao nhiêu USD?,"Dựa trên thông tin được cung cấp, không có dữ liệu nào đề cập đến ""IRA"" hay mức ưu đãi thuế tối đa cho người mua xe điện bằng USD. Do đó, không thể trả lời câu hỏi này.","Dựa trên các đoạn văn bản được cung cấp, không có thông tin nào đề cập đến mức ưu đãi thuế tối đa từ Đạo luật Giảm lạm phát (IRA) cho người mua xe điện bằng USD. Các văn bản chỉ đề cập đến việc IRA đã thúc đẩy thị trường sản xuất xe điện và pin tại Hoa Kỳ, cũng như các khoản đầu tư và việc làm liên quan.",1.2,2.46,18,5,5,5,Ngang nhau,Thông tin chính sách rõ ràng
+14,Tổng số xe điện mới bán tại Mỹ trong Q1 2024 là bao nhiêu chiếc?,"Dựa trên thông tin được cung cấp, không có dữ liệu về tổng số xe điện mới bán tại Mỹ trong Q1 2024. Context chỉ đề cập đến kết quả kinh doanh của Zeekr Intelligent Technology Holding Limited, bao gồm số lượng xe giao hàng, doanh số bán xe, biên lợi nhuận xe, tổng doanh thu và lợi nhuận gộp trong các quý và tháng cụ thể.","Trong Q1 2024, người Mỹ đã mua 268.909 xe điện mới tại Mỹ. Tỷ lệ xe điện trên tổng số xe mới bán ra trong Q1 là 7,3%, giảm so với Q4 2023. Mặc dù doanh số bán xe điện hàng năm tại Mỹ vẫn tiếp tục tăng, nhưng tốc độ tăng trưởng đã chậm lại đáng kể. Doanh số bán hàng trong Q1 tăng 2,6% so với cùng kỳ năm trước, nhưng giảm 15,2% so với Q4 2023.",1.74,2.22,15,5,4,4,Ngang nhau,Tra cứu số liệu đơn
+15,Tỷ lệ thâm nhập BEV toàn cầu năm 2023 là bao nhiêu phần trăm?,"Dựa trên thông tin được cung cấp, không có dữ liệu nào cho phép xác định tỷ lệ thâm nhập BEV toàn cầu năm 2023. Context chỉ bao gồm kết quả tài chính và số liệu giao hàng của Polestar và Zeekr Intelligent Technology Holding Limited.","Dựa trên các đoạn văn bản được cung cấp, không có thông tin trực tiếp về tỷ lệ thâm nhập BEV toàn cầu năm 2023.
+
+Tuy nhiên, có một số thông tin liên quan:
+
+*   **Thị trường Mỹ:** Năm 2023, xe điện (bao gồm cả BEV và PHEV) chiếm 7,6% tổng thị trường xe tại Mỹ, tăng từ 5,9% năm trước. (doc_30)
+*   **Dự báo tăng trưởng BEV toàn cầu:** Citi Research dự báo tăng trưởng khối lượng BEV toàn cầu sẽ là 12% trong năm nay (không rõ năm cụ thể, nhưng có thể là 2024 dựa trên ngữ cảnh). Tăng trưởng khu vực dao động từ -1% ở Châu Âu đến +6% ở Trung Quốc. (doc_5, doc_32)
+*   **Doanh số xe điện hóa toàn cầu:** Doanh số xe điện hóa toàn cầu vượt 10 triệu chiếc vào năm 2022, tăng hơn 50% so với năm 2021 và dự kiến đạt khoảng 40 triệu vào năm 2030. (doc_70)
+
+Các thông tin này cho thấy xu hướng tăng trưởng của xe điện, nhưng không cung cấp tỷ lệ thâm nhập BEV toàn cầu cụ thể cho năm 2023.",1.14,2.89,25,5,4,4,Ngang nhau,Tra cứu tỷ lệ đơn
+16,"Từ năm 2010 đến 2020, thị trường EV tại Mỹ phát triển thế nào và đâu là yếu tố chính?","Từ năm 2010 đến 2020, thị trường xe điện (EV) tại Mỹ đã có sự tăng trưởng đáng kể.
+
+*   **Tăng trưởng:** Thị trường đã phát triển từ mức chỉ vài nghìn xe vào năm 2010 lên hơn 315.000 xe bán ra hàng năm trong giai đoạn 2018-2020.
+*   **Yếu tố chính:** Các bang có quy định về Xe phát thải bằng không (ZEV) đóng vai trò quan trọng. Tại các bang này, tỷ lệ xe điện chiếm 5% và có sẵn ít nhất 13 mẫu xe điện nhiều hơn. Điều này cho thấy các quy định và sự đa dạng về mẫu mã là những động lực thúc đẩy thị trường EV.","Từ năm 2010 đến 2020, thị trường xe điện (EV) tại Mỹ đã có sự tăng trưởng đáng kể. Năm 2010, chỉ có vài nghìn xe được bán ra, nhưng đến giai đoạn 2018-2020, con số này đã vượt mốc 315.000 xe bán ra hàng năm. Tỷ lệ xe điện trong tổng số xe mới bán ra cũng tăng từ khoảng 2% năm 2019 lên 2.4% năm 2020.
+
+Tuy nhiên, các đoạn văn bản được cung cấp không nêu rõ yếu tố chính thúc đẩy sự phát triển này trong giai đoạn 2010-2020. Các văn bản chỉ đề cập đến việc ""các bang và thành phố có thị trường xe điện thành công nhất tiếp tục có..."" mà không hoàn thành ý hoặc đi sâu vào nguyên nhân cụ thể.",1.74,2.45,8,5,5,3,GraphRAG,Timeline + causal chain qua nhiều năm
+17,Cadillac đạt mức tăng trưởng EV đột phá trong Q1 2024 như thế nào và mẫu xe nào đóng góp?,"Dựa trên thông tin được cung cấp, không có dữ liệu nào về Cadillac. Context chỉ đề cập đến Zeekr Intelligent Technology Holding Limited. Do đó, không thể trả lời câu hỏi về mức tăng trưởng EV của Cadillac và mẫu xe đóng góp trong Q1 2024.","Dựa trên các đoạn văn bản được cung cấp, không có thông tin nào đề cập đến mức tăng trưởng EV đột phá của Cadillac trong Q1 2024 hoặc mẫu xe nào đã đóng góp vào mức tăng trưởng đó.
+
+Các văn bản chỉ đề cập đến xu hướng chung của thị trường xe điện tại Mỹ, bao gồm:
+*   Tăng trưởng doanh số xe điện tại Mỹ đang chậm lại trong Q1 2024, với tỷ lệ 7.3% tổng doanh số xe mới.
+*   Doanh số xe điện tại Mỹ đã vượt mốc 1 triệu vào năm 2023, chiếm 7.6% thị phần.
+*   Nhu cầu xe điện tại Mỹ vẫn tiếp tục tăng trưởng đáng kể từ năm 2021 đến Q3 2023.
+*   ZEEKR báo cáo kết quả tài chính Q1 2024, cho thấy số lượng xe giao hàng là 33,059, giảm so với Q4 2023.
+*   Dự báo tăng trưởng doanh số xe điện toàn cầu sẽ khiêm tốn trong năm nay và sau đó sẽ tăng tốc.",1.22,3.27,15,5,5,3,GraphRAG,Brand → Model → Sales figure traversal
+18,"Dự báo tỷ lệ thâm nhập EV năm 2030 tại Mỹ, Châu Âu và Trung Quốc theo từng nguồn là gì?","Dựa trên thông tin được cung cấp, không có dữ liệu trực tiếp để dự báo tỷ lệ thâm nhập EV năm 2030 tại Mỹ, Châu Âu và Trung Quốc.
+
+Context chỉ đề cập đến:
+*   Tỷ lệ xe điện (EV) tại các bang có quy định về xe không phát thải (Zev) là 5%.
+*   Các bang này có nhiều mẫu xe điện hơn (ít nhất 13 mẫu).
+*   Các bang có quy định Zev chịu trách nhiệm cho khoảng hai phần ba doanh số bán xe điện tại Mỹ năm 2020, nhưng chỉ dưới một phần ba tổng doanh số xe hạng nhẹ.
+*   Thông tin về Vinfast, một nhà sản xuất EV, bao gồm kết quả tài chính Q3 2024, doanh số, doanh thu, vị thế tại Việt Nam, chiến lược tăng trưởng và cam kết về vốn.
+
+Do đó, không thể đưa ra dự báo tỷ lệ thâm nhập EV cho các khu vực được hỏi.","Dựa trên các đoạn văn bản được cung cấp, không có thông tin cụ thể về dự báo tỷ lệ thâm nhập EV năm 2030 tại Mỹ, Châu Âu và Trung Quốc.
+
+*   **Citi Research** dự báo tăng trưởng khối lượng xe điện chạy pin (BEV) toàn cầu sẽ tăng trưởng khiêm tốn 12% trong năm nay, với mức tăng trưởng khu vực dao động từ -1% ở Châu Âu đến +6% ở Trung Quốc. Tuy nhiên, không có dự báo cho năm 2030.
+*   **McKinsey** dự báo doanh số xe điện hóa sẽ đạt khoảng 40 triệu chiếc vào năm 2030, nhưng không cung cấp tỷ lệ thâm nhập cụ thể cho từng khu vực.
+*   **Goldman Sachs** đề cập đến việc doanh số xe điện đang chậm lại và nhu cầu dự kiến sẽ tăng dần, nhưng không đưa ra số liệu dự báo cho năm 2030.
+*   **BloombergNEF** được nhắc đến là có báo cáo ""Electric Vehicle Outlook"" hàng năm, nhưng nội dung chi tiết về dự báo tỷ lệ thâm nhập EV năm 2030 tại các khu vực này không được cung cấp trong các đoạn trích.",2.59,3.19,20,5,5,3,GraphRAG,Multi-region aggregation từ nhiều sources
+19,Tại sao doanh số Chevy Bolt giảm mạnh trong Q1 2024 và khi nào phiên bản mới ra mắt?,"Dựa trên thông tin được cung cấp, không có dữ liệu nào liên quan đến doanh số của Chevy Bolt. Context chỉ đề cập đến các số liệu tài chính và hoạt động của Zeekr Intelligent Technology Holding Limited trong Q1 2024 và các quý trước đó. Do đó, không thể trả lời câu hỏi về lý do giảm doanh số của Chevy Bolt hay thời điểm ra mắt phiên bản mới của mẫu xe này.","Dựa trên các đoạn văn bản được cung cấp, không có thông tin nào đề cập đến doanh số cụ thể của Chevy Bolt trong Q1 2024 hay thời điểm ra mắt phiên bản mới.
+
+Các văn bản chỉ đề cập đến xu hướng chung của thị trường xe điện tại Mỹ:
+*   Doanh số xe điện tại Mỹ đang tăng trưởng chậm lại trong Q1 2024, với tỷ lệ 7.3% tổng doanh số xe mới, giảm so với Q4 2023.
+*   Mặc dù có sự tăng trưởng hàng năm, tốc độ tăng trưởng đã chậm lại đáng kể.
+*   Nhiều người tiêu dùng Mỹ vẫn chưa nhanh chóng chuyển sang xe điện vì một số lý do cốt lõi.
+*   Tổng doanh số xe điện tại Mỹ đã vượt mốc 1 triệu vào năm 2023, chiếm 7.6% thị phần.
+*   Có ý kiến cho rằng doanh số xe điện toàn cầu đang chậm lại và xe hybrid/plug-in hybrid cạnh tranh hơn dự kiến.
+*   Tuy nhiên, một số nguồn khác lại cho rằng nhu cầu xe điện tại Mỹ vẫn tiếp tục tăng trưởng đáng kể.",1.33,3.12,15,5,4,4,Ngang nhau,"Fact rõ ràng, không cần multi-hop"
+20,Ford đạt tăng trưởng EV như thế nào trong Q1 2024 và đứng ở vị trí nào so với Tesla?,"Dựa trên thông tin được cung cấp, không có dữ liệu về tăng trưởng EV của Ford trong Q1 2024 hoặc so sánh với Tesla. Context chỉ tập trung vào kết quả tài chính và hoạt động của Zeekr Intelligent Technology Holding Limited trong Q1 2024 và các quý trước đó. Do đó, không thể trả lời câu hỏi về Ford và Tesla.","Dựa trên các đoạn văn bản được cung cấp, không có thông tin cụ thể về tăng trưởng EV của Ford trong Q1 2024 hoặc vị trí của Ford so với Tesla.
+
+Các đoạn văn bản chỉ đề cập đến:
+*   Tốc độ tăng trưởng doanh số xe điện (EV) tại Mỹ đang chậm lại trong Q1 2024, với tổng cộng 268.909 xe được bán ra, chiếm 7,3% thị phần xe mới.
+*   Doanh số EV tại Mỹ đã vượt mốc 1 triệu xe trong năm 2023, chiếm 7,6% thị phần.
+*   Tesla là một trong những tên tuổi dẫn đầu thị trường EV, nhưng cũng đang đối mặt với sự cạnh tranh ngày càng tăng từ các nhà sản xuất ô tô truyền thống và các startup.
+*   Tăng trưởng doanh số EV toàn cầu dự kiến sẽ chậm lại trong năm nay nhưng sẽ tăng tốc trong dài hạn.
+
+Do đó, không thể trả lời câu hỏi về hiệu suất của Ford so với Tesla trong Q1 2024.",1.25,2.8,15,5,5,3,GraphRAG,Rank comparison: Ford vs Tesla via graph
